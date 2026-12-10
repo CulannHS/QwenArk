@@ -1,0 +1,22 @@
+# your personal model list (ship models.example.txt instead)
+models.txt
+
+# the archive itself and its bookkeeping
+ModelArchive/
+_manifest.json
+_archive.log
+*.incomplete
+.cache/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# os / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

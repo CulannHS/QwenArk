@@ -1,0 +1,17 @@
+# QwenArk model list — copy this to  models.txt  and edit.
+#
+# One Hugging Face repo id per line.  Optionally add  | a note  after it.
+# Lines starting with '#' are ignored.  A name containing 'GGUF' pulls only a
+# few quant levels instead of every file.
+#
+# Run  `python qwenark.py --check`  to verify every line before pulling.
+
+Qwen/Qwen3.5-4B                       | small, quick to pull — good first test
+Qwen/Qwen3-Embedding-8B               | embeddings
+Qwen/Qwen3-Reranker-8B                | reranking
+Qwen/Qwen3-Coder-30B-A3B-Instruct     | coding
+Qwen/Qwen4-35B-A3B                    | latest flagship (big — check your free space)
+
+# Not just Qwen — any public repo works:
+# meta-llama/Llama-3.1-8B-Instruct    | (gated: huggingface-cli login first)
+# mistralai/Mistral-7B-Instruct-v0.3
